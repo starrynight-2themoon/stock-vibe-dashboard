@@ -1,3 +1,6 @@
 streamlit
 pandas
 FinanceDataReader
+lxml
+beautifulsoup4
+html5lib
